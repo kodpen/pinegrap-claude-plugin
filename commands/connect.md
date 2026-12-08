@@ -9,5 +9,5 @@ Check whether the person's Pinegrap site is connected.
 3. If they are not there, explain how to connect:
    - The address is the site's own web address followed by `/mcp.php`, for example `https://www.example.com/mcp.php`.
    - In Claude and Cowork: Customize, then Connectors, add a custom connector with that address. The site asks the person to sign in and to allow the connection.
-   - In Claude Code: this plugin asks for the address when it is enabled; the site then asks the person to sign in.
+   - In Claude Code: `claude mcp add --transport http pinegrap <address>`, then `/mcp` to sign in on the site.
    - If the address answers "not found", the site does not accept outside applications yet: its administrator turns that on in the panel under Application Access.

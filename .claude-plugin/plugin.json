@@ -21,13 +21,5 @@
     "e-commerce",
     "forms",
     "workspace"
-  ],
-  "userConfig": {
-    "site_mcp_url": {
-      "type": "string",
-      "title": "Your site's MCP address",
-      "description": "The MCP address of your Pinegrap site: its own web address followed by /mcp.php, for example https://www.example.com/mcp.php",
-      "required": true
-    }
-  }
+  ]
 }

@@ -6,7 +6,7 @@ description: Read a Pinegrap site's pages and folders and adjust a page's settin
 # Pages and folders
 
 ## Before anything else
-- Look for the Pinegrap site's tools, such as `pages_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code this plugin asks for the address when it is enabled), then stop.
+- Look for the Pinegrap site's tools, such as `pages_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code with `claude mcp add --transport http pinegrap <address>`), then stop.
 - Call `guide_read` with `topic` "content" once before the first page call, and follow it.
 
 ## Reading

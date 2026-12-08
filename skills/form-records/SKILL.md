@@ -6,7 +6,7 @@ description: Read the records people sent through a Pinegrap site's forms, such 
 # Form records
 
 ## Before anything else
-- Look for the Pinegrap site's tools, such as `forms_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code this plugin asks for the address when it is enabled), then stop.
+- Look for the Pinegrap site's tools, such as `forms_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code with `claude mcp add --transport http pinegrap <address>`), then stop.
 - Call `guide_read` with `topic` "forms" once before the first call, and follow it.
 
 ## Reading

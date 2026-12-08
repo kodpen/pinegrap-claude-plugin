@@ -7,7 +7,7 @@ description: Find your way round a Pinegrap site. Use when the person asks what 
 
 ## Before anything else
 - This skill works only through the person's own Pinegrap site, connected as an MCP server. Look for its tools, such as `meta_read` and `guide_read`; the app may show them with a prefix.
-- If there are no such tools, tell the person to connect their site first. The address is their site's own address followed by `/mcp.php`, for example `https://www.example.com/mcp.php`. In Claude and Cowork they add it under Customize, Connectors, as a custom connector; in Claude Code this plugin asks for it when it is enabled. Then stop: do not describe the site from guesses.
+- If there are no such tools, tell the person to connect their site first. The address is their site's own address followed by `/mcp.php`, for example `https://www.example.com/mcp.php`. In Claude and Cowork they add it under Customize, Connectors, as a custom connector; in Claude Code they add it with `claude mcp add --transport http pinegrap <address>`. Then stop: do not describe the site from guesses.
 
 ## How to look round
 1. Call `meta_read` with no arguments. It tells the site's title, language, time zone, version, whether the store is on and its currency, the order statuses, and which features are on.

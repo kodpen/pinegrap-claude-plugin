@@ -1,9 +1,9 @@
 # Pinegrap for Claude
 
-Work on your own Pinegrap site from Claude. This plugin connects Claude to the
-MCP server every Pinegrap site carries at `https://<your site>/mcp.php` and adds
-skills that tell Claude how to use it well: read the site's own guide first,
-rehearse every change, and leave money alone.
+Work on your own Pinegrap site from Claude. Every Pinegrap site carries an MCP
+server at `https://<your site>/mcp.php`. You connect it to Claude yourself, and
+this plugin adds the skills that tell Claude how to use it well: read the
+site's own guide first, rehearse every change, and leave money alone.
 
 ## What it does
 
@@ -45,17 +45,16 @@ How the skills behave:
 ## Connect in Claude Code
 
 1. Install or enable the plugin.
-2. When asked for **Your site's MCP address**, enter your site's address followed
-   by `/mcp.php`, for example `https://www.example.com/mcp.php`.
-3. On the first call your site opens its sign-in and consent screen in the browser.
-   Sign in, review the rights and allow them.
+2. Add your site as a server, with its address followed by `/mcp.php`:
+   `claude mcp add --transport http pinegrap https://www.example.com/mcp.php`
+3. Run `/mcp`, pick `pinegrap` and authenticate: your site opens its sign-in and
+   consent screen in the browser. Sign in, review the rights and allow them.
 
 To try a local copy of this folder: `claude --plugin-dir ./pinegrap-claude-plugin`.
 
 ## Connect in Claude (web, desktop, mobile) and Cowork
 
-The skills load in these apps, but a server whose address you type in is not
-set up by the plugin there. Add your site as a custom connector yourself:
+The skills load in these apps too. Add your site as a custom connector:
 
 1. Open Customize, then Connectors, and add a custom connector.
 2. Give it a name such as "My Pinegrap site" and the address
@@ -67,9 +66,10 @@ are connected, a skill tells you to connect your site and stops.
 
 ## What data goes where
 
-- The plugin is a set of skills plus the address of your own site. It runs no
-  program on your computer: no hooks, no scripts, no local server, and no
-  advertising, analytics or tracking code.
+- The plugin is a set of skills. It holds no server and no address: you connect
+  your own site to Claude yourself. It runs no program on your computer: no
+  hooks, no scripts, no local server, and no advertising, analytics or tracking
+  code.
 - Claude reads from your site only what you allowed when you connected: pages,
   folders, products and stock, orders with their documents and returns, forms
   and form records, Workspace channels, messages and e-mail. These records can

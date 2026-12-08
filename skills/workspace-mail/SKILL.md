@@ -6,7 +6,7 @@ description: Read a Pinegrap Workspace e-mail inbox, triage conversations and pr
 # Workspace e-mail
 
 ## Before anything else
-- Look for the Pinegrap site's tools, such as `workspace_mail_conversations_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code this plugin asks for the address when it is enabled), then stop.
+- Look for the Pinegrap site's tools, such as `workspace_mail_conversations_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code with `claude mcp add --transport http pinegrap <address>`), then stop.
 - Call `guide_read` with `topic` "workspace" once before the first call, and follow it.
 
 ## Reading

@@ -6,7 +6,7 @@ description: Follow and summarise Pinegrap Workspace channels, find messages, po
 # Workspace channels
 
 ## Before anything else
-- Look for the Pinegrap site's tools, such as `workspace_channels_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code this plugin asks for the address when it is enabled), then stop. If the site has no Workspace tools, Workspace is off on that site.
+- Look for the Pinegrap site's tools, such as `workspace_channels_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code with `claude mcp add --transport http pinegrap <address>`), then stop. If the site has no Workspace tools, Workspace is off on that site.
 - Call `guide_read` with `topic` "workspace" once before the first call, and follow it.
 - The site also offers the prompts `channel_summary` and `weekly_report`.
 

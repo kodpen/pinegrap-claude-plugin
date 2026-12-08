@@ -4,7 +4,7 @@ This policy applies to the Pinegrap plugin for Claude, published by Kodpen. In s
 
 ## What is the plugin?
 
-- A set of instructions (skills) that tell Claude how to work on a Pinegrap site, and a place for the address of your site's own MCP server, which you enter when you install it.
+- A set of instructions (skills) that tell Claude how to work on a Pinegrap site. You connect your own site to Claude yourself; the plugin holds no server and no address.
 - It holds no program that runs on your computer, and no advertising, analytics or tracking code.
 
 ## Which data does it use?

@@ -6,7 +6,7 @@ description: Read a Pinegrap store's orders, their documents and returns, withou
 # Orders (read only)
 
 ## Before anything else
-- Look for the Pinegrap site's tools, such as `orders_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code this plugin asks for the address when it is enabled), then stop.
+- Look for the Pinegrap site's tools, such as `orders_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code with `claude mcp add --transport http pinegrap <address>`), then stop.
 - Call `guide_read` with `topic` "store" once before the first order call, and follow it.
 - `meta_read` gives the currency and the order statuses. Amounts are whole numbers of the currency's smallest unit (`minor_units`); show them in the currency.
 

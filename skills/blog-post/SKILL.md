@@ -6,7 +6,7 @@ description: Write a blog post, news item or other collection entry on a Pinegra
 # A blog post as a draft
 
 ## Before anything else
-- Look for the Pinegrap site's tools, such as `forms_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code this plugin asks for the address when it is enabled), then stop.
+- Look for the Pinegrap site's tools, such as `forms_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code with `claude mcp add --transport http pinegrap <address>`), then stop.
 - Call `guide_read` with `topic` "forms" once before the first call, and follow it. A blog is a collection: a form whose records are shown as pages.
 - The site also offers the prompt `blog_post` (arguments `form_id` and `topic`), which walks through the same steps.
 

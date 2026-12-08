@@ -6,7 +6,7 @@ description: Read a Pinegrap store's products and stock, and prepare product or 
 # Products and stock
 
 ## Before anything else
-- Look for the Pinegrap site's tools, such as `products_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code this plugin asks for the address when it is enabled), then stop.
+- Look for the Pinegrap site's tools, such as `products_list` and `guide_read`; the app may show them with a prefix. If there are none, tell the person to connect their site as a custom connector at `https://<their site>/mcp.php` (in Claude Code with `claude mcp add --transport http pinegrap <address>`), then stop.
 - Call `guide_read` with `topic` "store" once before the first product call, and follow it.
 - `meta_read` says whether the store is on and its currency. Prices are whole numbers of the currency's smallest unit (`minor_units`); show them to the person in the currency.
 
