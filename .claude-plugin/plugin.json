@@ -1,0 +1,33 @@
+{
+  "name": "pinegrap",
+  "displayName": "Pinegrap",
+  "version": "1.0.0",
+  "description": "Work on your own Pinegrap site from Claude: find your way round it, read and adjust pages and products, read orders, draft blog posts, handle form records, and follow Workspace channels and e-mail. Every call goes to the site you connect, with your own rights there.",
+  "author": {
+    "name": "Kodpen",
+    "url": "https://kodpen.com"
+  },
+  "homepage": "https://pinegrap.com/",
+  "repository": "https://github.com/kodpen/pinegrap-claude-plugin",
+  "documentationUrl": "https://pinegrap.com/claude",
+  "supportUrl": "https://pinegrap.com/contact",
+  "privacyPolicyUrl": "https://pinegrap.com/claude-privacy",
+  "icon": "./icon.png",
+  "license": "MIT",
+  "keywords": [
+    "pinegrap",
+    "cms",
+    "website",
+    "e-commerce",
+    "forms",
+    "workspace"
+  ],
+  "userConfig": {
+    "site_mcp_url": {
+      "type": "string",
+      "title": "Your site's MCP address",
+      "description": "The MCP address of your Pinegrap site: its own web address followed by /mcp.php, for example https://www.example.com/mcp.php",
+      "required": true
+    }
+  }
+}
