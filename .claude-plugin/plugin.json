@@ -1,6 +1,6 @@
 {
-  "name": "pinegrap",
-  "displayName": "Pinegrap",
+  "name": "pinegrap-cms",
+  "displayName": "Pinegrap CMS",
   "version": "1.0.0",
   "description": "Work on your own Pinegrap site from Claude: find your way round it, read and adjust pages and products, read orders, draft blog posts, handle form records, and follow Workspace channels and e-mail. Every call goes to the site you connect, with your own rights there.",
   "author": {

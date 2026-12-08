@@ -20,7 +20,7 @@ Skills:
 | `workspace-channels` | Follow and summarise Workspace channels, post an approved message, propose changes. |
 | `workspace-mail` | Read the Workspace inbox, triage conversations and prepare answers as drafts. |
 
-Commands: `/pinegrap:my-day` (your day in Workspace) and `/pinegrap:connect`
+Commands: `/pinegrap-cms:my-day` (your day in Workspace) and `/pinegrap-cms:connect`
 (check the connection or explain how to make it).
 
 How the skills behave:
