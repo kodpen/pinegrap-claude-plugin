@@ -81,8 +81,10 @@ are connected, a skill tells you to connect your site and stops.
   nothing anywhere else; Kodpen runs no server between the two, receives
   nothing and keeps nothing. What Claude reads becomes part of your
   conversation with Claude, handled under Anthropic's terms.
-- To take the access back, remove Claude's connection on your site (Application
-  Access in the panel), or remove the plugin or disconnect the connector in Claude.
+- To take the access back, end the connection on your site (Connected
+  applications in your account; an administrator can also turn it off under
+  Application Access in the panel), or remove the plugin or disconnect the
+  connector in Claude.
 
 The full privacy policy is in [`PRIVACY.md`](PRIVACY.md) and at
 https://pinegrap.com/claude-privacy.

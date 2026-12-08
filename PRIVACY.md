@@ -11,7 +11,7 @@ This policy applies to the Pinegrap plugin for Claude, published by Kodpen. In s
 
 - When you connect, you sign in on your own site and choose there what Claude may read and what it may change. Your site gives the access; your password is not shared with Claude or with Kodpen.
 - While you work, Claude calls your site and reads or changes only what you allowed: for example pages, products, orders, form records, Workspace messages and e-mail. These records can hold personal data of your visitors and customers.
-- The data travels directly between Claude and your site, over your site's https address. Claude connects only to an https address.
+- The data travels directly between Claude and your site. Enter your site's https address, so that the data travels encrypted.
 
 ## Where is the data kept?
 
@@ -31,7 +31,7 @@ This policy applies to the Pinegrap plugin for Claude, published by Kodpen. In s
 
 ## How do you take the access back?
 
-- On your site: open Application Access in the panel and remove Claude's connection. From that moment Claude can no longer reach the site.
+- On your site: open Connected applications in your account and press End connection. An administrator can also turn it off under Application Access in the panel.
 - In Claude: remove the plugin, or disconnect the connector.
 
 ## Contact
