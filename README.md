@@ -83,8 +83,8 @@ are connected, a skill tells you to connect your site and stops.
   conversation with Claude, handled under Anthropic's terms.
 - To take the access back, end the connection on your site (Connected
   applications in your account; an administrator can also turn it off under
-  Application Access in the panel), or remove the plugin or disconnect the
-  connector in Claude.
+  Application Access in the panel), or disconnect or remove the connector in
+  Claude. Removing the plugin takes away the skills, not the connection.
 
 The full privacy policy is in [`PRIVACY.md`](PRIVACY.md) and at
 https://pinegrap.com/claude-privacy.

@@ -32,7 +32,7 @@ This policy applies to the Pinegrap plugin for Claude, published by Kodpen. In s
 ## How do you take the access back?
 
 - On your site: open Connected applications in your account and press End connection. An administrator can also turn it off under Application Access in the panel.
-- In Claude: remove the plugin, or disconnect the connector.
+- In Claude: disconnect or remove the connector.
 
 ## Contact
 
